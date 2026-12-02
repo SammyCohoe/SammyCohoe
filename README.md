@@ -1,12 +1,6 @@
 # Hey, I'm Samuel Cohoe
  
-New grad software engineer (BESc, Western University) with full-stack experience from Western and CARFAX, where I built React/TypeScript frontends, Spring Boot APIs, and SQL-backed services. Recently I've taken more of an interest in backend and distributed systems.
- 
-## What I've been working on
- 
-- **Wallet and Ledger** — A Go backend for a distributed, event-sourced financial ledger, currently in progress. Working on double-entry bookkeeping, idempotent transfers, and concurrency/chaos tests to prove money is never lost, duplicated, or created.
-- **OS Concepts in C++** – Refreshing myself on C++ advanced topics including process and thread management as well as intra- and inter-process communication.
-- **Arch Linux + Ricing** – Experimenting with Arch Linux and ricing on an old HP Specter x360.
+New grad software engineer (BESc, Western University) with full-stack experience from Western and CARFAX, where I built React/TypeScript frontends, Spring Boot APIs, and SQL-backed services. Recently I've taken more of an interest in machine learning and data engineering.
 
 ## Stack
  
@@ -14,8 +8,7 @@ New grad software engineer (BESc, Western University) with full-stack experience
  
 ## Currently
  
-- Going deeper on backend and distributed systems
-- Looking for entry level fullstack, dev ops, or backend engineering roles.
+- Looking for entry level fullstack/backend, dev ops, or machine learning roles.
 
 ## Outside of code
 Lifting, travelling, reading, movies and TV.
